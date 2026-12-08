@@ -1,6 +1,6 @@
-# OpenChoreo Sample Workloads
+# OpenRiti Sample Workloads
 
-Welcome to the official repository of sample workloads for **[OpenChoreo](https://github.com/openchoreo/openchoreo)**! 
+Welcome to the official repository of sample workloads for **[OpenRiti](https://github.com/openchoreo/openchoreo)** (formerly OpenChoreo)! 
 
 This repository provides a curated collection of examples to help you get started with OpenChoreo, the open-source internal developer platform. These samples demonstrate various deployment patterns and best practices for building, deploying, and managing your applications on the platform.
 
